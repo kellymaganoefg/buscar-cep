@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de CEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Busca de CEP</h1>
+
+    <input
+        type="text"
+        id="cep"
+        placeholder="Digite o CEP"
+        maxlength="9">
+
+    <button id="buscar">Buscar</button>
+    <button id="limpar">Limpar</button>
+
+    <p id="aviso"></p>
+
+    <div id="endereco" hidden>
+        <p>Rua: <b id="rua"></b></p>
+        <p>Bairro: <b id="bairro"></b></p>
+        <p>Cidade: <b id="cidade"></b></p>
+        <p>Estado: <b id="estado"></b></p>
+        <p>DDD: <b id="ddd"></b></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
